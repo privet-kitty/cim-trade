@@ -1,0 +1,37 @@
+.*
+!.gitignore
+!.github/
+!.vscode/
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Jupyter Notebook
+*.ipynb
+.ipynb_checkpoints
+
+# Binary files
+*.pkl
+
+# Data files
+data/omie/
+
+# Output files
+simulation_results/
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# Archive files
+*.zip
+*.tar.gz
+
+memos/
+memo.md

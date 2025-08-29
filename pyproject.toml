@@ -1,0 +1,46 @@
+[project]
+name = "cim"
+version = "0.1.0"
+description = "Algorithmic trading experiments for continuous intraday markets"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "joblib>=1.5.0",
+    "pydantic>=2.11.4",
+    "scipy>=1.11.0",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "pytest>=8.3.5",
+    "sortedcontainers>=2.4.0",
+    "streamlit>=1.45.1",
+    "matplotlib>=3.10.3",
+    "gradio>=5.31.0",
+    "ortools>=9.14.6206",
+    "plotly>=6.2.0",
+]
+
+[tool.uv]
+python-preference = "only-managed"
+
+[tool.mypy]
+strict = true
+follow_imports = "silent"
+ignore_missing_imports = true
+python_version = "3.12"
+show_column_numbers = true
+
+[tool.ruff]
+line-length = 100
+
+[tool.vulture]
+ignore_names = ["model_config"]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.15.0",
+    "pytest>=8.3.5",
+    "requests>=2.32.3",
+    "ruff>=0.11.11",
+    "types-requests>=2.32.4.20250809",
+    "vulture>=2.14",
+]
